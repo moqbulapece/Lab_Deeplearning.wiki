@@ -5,3 +5,8 @@
 
 
 [Lab2_text_cnn.py](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/lab2_train.py)
+
+Pycharm Result:
+
+![https://github.com/moqbulapece/Lab_Deeplearning/wiki/Lab_2_assignments/_edit](output)
+
