@@ -8,7 +8,5 @@
 
 Pycharm Result:
 
-![https://github.com/moqbulapece/Lab_Deeplearning/wiki/Lab_2_assignments/_edit](output)
-
 ![output](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/output.PNG)
 
