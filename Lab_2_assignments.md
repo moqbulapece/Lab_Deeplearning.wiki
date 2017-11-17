@@ -1,0 +1,1 @@
+[Lab2_text_cnn.py](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/Lab2_text_cnn.py)
