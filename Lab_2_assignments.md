@@ -12,3 +12,5 @@ Pycharm Result:
 
 Tensorboard Graph:
 ![graph](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/tensor_graph.PNG)
+
+![gg](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/Tensorboard%20Distribution.docx)
