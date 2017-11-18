@@ -17,11 +17,15 @@ Tensorboard Scalars:
 ![ten_scalars](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/tens_scalar.PNG)
 
 
+
+
 Tensorboard Distribution:
 ![dis](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/Tens_distribution.PNG)
 
 
+
+
 Tensorboard Histograms:
 
-![tens_hist](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/tens_histogram.PNG)
+![tens_hist](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/tens1_histogram.PNG)
 
