@@ -7,14 +7,26 @@
 
 [lab2_train.py](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/lab2_train.py)
 
+
+
 Pycharm Result:
+
+
 
 ![output](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/output.PNG)
 
+
+
 Tensorboard Graph:
+
+
 ![graph](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/tensor_graph.PNG)
 
+
+
 Tensorboard Scalars:
+
+
 ![ten_scalars](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/tens_scalar.PNG)
 
 
