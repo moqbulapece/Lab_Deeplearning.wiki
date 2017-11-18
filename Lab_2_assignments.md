@@ -13,7 +13,15 @@ Pycharm Result:
 Tensorboard Graph:
 ![graph](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/tensor_graph.PNG)
 
+Tensorboard Scalars:
+![ten_scalars](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/tens_scalar.PNG)
+
 
 Tensorboard Distribution:
 ![dis](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/Tens_distribution.PNG)
+
+
+Tensorboard Histograms:
+
+![tens_hist](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/tens_histogram.PNG)
 
