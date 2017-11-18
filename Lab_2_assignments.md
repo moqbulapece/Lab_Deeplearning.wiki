@@ -4,7 +4,8 @@
 [lab2_eval.py](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/lab2_eval.py)
 
 
-[Lab2_text_cnn.py](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/lab2_train.py)
+
+[lab2_train.py](https://github.com/moqbulapece/Lab_Deeplearning/blob/master/lab2_train.py)
 
 Pycharm Result:
 
